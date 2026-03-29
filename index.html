@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="ko" data-current-lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="GitHub Pages 기반 개발자 포트폴리오. 프론트엔드, 제품 사고, 협업 경험을 에디토리얼 톤으로 소개합니다."
+    />
+    <title>Kim Dev Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <div class="header-inner">
+        <a class="brand" href="./index.html">
+          <span class="brand-mark">KD</span>
+          <span class="brand-text">
+            <span data-lang="ko">김개발 포트폴리오</span>
+            <span data-lang="en">Kim Dev Portfolio</span>
+          </span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary Navigation">
+          <a href="#about">
+            <span data-lang="ko">소개</span>
+            <span data-lang="en">About</span>
+          </a>
+          <a href="#skills">
+            <span data-lang="ko">기술</span>
+            <span data-lang="en">Skills</span>
+          </a>
+          <a href="#projects">
+            <span data-lang="ko">프로젝트</span>
+            <span data-lang="en">Projects</span>
+          </a>
+          <a href="#contact">
+            <span data-lang="ko">연락</span>
+            <span data-lang="en">Contact</span>
+          </a>
+        </nav>
+
+        <div class="lang-toggle" role="group" aria-label="Language Switch">
+          <button type="button" class="lang-btn is-active" data-lang-switch="ko" aria-pressed="true">
+            KO
+          </button>
+          <button type="button" class="lang-btn" data-lang-switch="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section hero" id="hero">
+        <p class="hero-kicker">ISSUE 01 / DEVELOPER PROFILE</p>
+        <div class="hero-layout">
+          <div>
+            <h1 class="hero-title">
+              <span data-lang="ko">코드는 기능을 만들고, 경험은 신뢰를 만듭니다.</span>
+              <span data-lang="en">Code builds features, experience builds trust.</span>
+            </h1>
+            <p class="hero-copy">
+              <span data-lang="ko">
+                사용자 문제를 정의하고 빠르게 프로토타입을 검증해 제품으로 연결하는 개발자입니다. 아이디어를
+                화면 위에서 작동하는 결과물로 바꾸는 과정에 집중합니다.
+              </span>
+              <span data-lang="en">
+                I turn user problems into working interfaces and validated product outcomes. I focus on shipping
+                clear, reliable experiences from early prototypes to production.
+              </span>
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects">
+                <span data-lang="ko">프로젝트 보기</span>
+                <span data-lang="en">View Projects</span>
+              </a>
+              <a class="btn btn-ghost" href="#contact">
+                <span data-lang="ko">함께 일하기</span>
+                <span data-lang="en">Work With Me</span>
+              </a>
+            </div>
+          </div>
+          <aside class="hero-aside" aria-label="Profile Snapshot">
+            <img src="./assets/img/profile.svg" alt="Developer profile artwork" loading="lazy" />
+            <div class="hero-aside-body">
+              <p>
+                <span data-lang="ko">현재 포커스</span>
+                <span data-lang="en">Current Focus</span>
+              </p>
+              <h2>
+                <span data-lang="ko">프론트엔드 아키텍처 · 제품 실험 · DX 개선</span>
+                <span data-lang="en">Frontend Architecture · Product Experiments · DX Improvements</span>
+              </h2>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section split-section" id="about">
+        <div class="section-head">
+          <p class="section-kicker">ABOUT</p>
+          <h2>
+            <span data-lang="ko">문제를 설계하고, 빠르게 검증하고, 단단하게 배포합니다.</span>
+            <span data-lang="en">Design the problem, validate quickly, ship with reliability.</span>
+          </h2>
+        </div>
+        <div class="about-grid">
+          <p class="about-copy">
+            <span data-lang="ko">
+              사용자 여정에서 마찰이 큰 지점을 찾고, 가설을 세운 뒤, 데이터와 인터뷰로 검증합니다. 이후 코드
+              품질과 운영 가능성을 고려한 구조로 제품에 반영합니다. 좋은 UI는 결국 팀의 실행력을 높인다고
+              믿습니다.
+            </span>
+            <span data-lang="en">
+              I identify friction in user journeys, test hypotheses with product signals and interviews, then
+              implement maintainable systems that teams can operate with confidence. Great UI is a force multiplier
+              for execution.
+            </span>
+          </p>
+          <ul class="fact-list">
+            <li>
+              <h3>4+</h3>
+              <p>
+                <span data-lang="ko">제품 개발 경험</span>
+                <span data-lang="en">Years of Product Development</span>
+              </p>
+            </li>
+            <li>
+              <h3>20+</h3>
+              <p>
+                <span data-lang="ko">출시/개선 프로젝트</span>
+                <span data-lang="en">Shipped Improvements</span>
+              </p>
+            </li>
+            <li>
+              <h3>3x</h3>
+              <p>
+                <span data-lang="ko">핵심 전환율 개선 사례</span>
+                <span data-lang="en">Conversion Lift Cases</span>
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="section-head">
+          <p class="section-kicker">SKILLS</p>
+          <h2>
+            <span data-lang="ko">아이디어를 배포 가능한 제품으로 바꾸는 기술 스택</span>
+            <span data-lang="en">A stack built to turn ideas into deployable products</span>
+          </h2>
+        </div>
+        <div class="skill-grid">
+          <article class="skill-card">
+            <h3>Frontend</h3>
+            <ul>
+              <li>HTML / CSS / JavaScript</li>
+              <li>TypeScript / React / Next.js</li>
+              <li>Animation, Accessibility, Performance</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3>Product</h3>
+            <ul>
+              <li>
+                <span data-lang="ko">문제정의와 가설 설계</span>
+                <span data-lang="en">Problem Framing & Hypothesis Design</span>
+              </li>
+              <li>
+                <span data-lang="ko">A/B 테스트와 지표 해석</span>
+                <span data-lang="en">A/B Testing & Metrics Interpretation</span>
+              </li>
+              <li>
+                <span data-lang="ko">실험 기반 의사결정</span>
+                <span data-lang="en">Experiment-driven Decisions</span>
+              </li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3>Collaboration</h3>
+            <ul>
+              <li>GitHub / PR Workflow</li>
+              <li>
+                <span data-lang="ko">문서화와 비동기 커뮤니케이션</span>
+                <span data-lang="en">Documentation & Async Communication</span>
+              </li>
+              <li>
+                <span data-lang="ko">디자인-개발 협업</span>
+                <span data-lang="en">Design-to-Engineering Delivery</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-head">
+          <p class="section-kicker">PROJECTS</p>
+          <h2>
+            <span data-lang="ko">최근 작업 3선</span>
+            <span data-lang="en">Selected Work (3 Projects)</span>
+          </h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <img src="./assets/img/project-01.svg" alt="Analytics dashboard preview" loading="lazy" />
+            <div class="project-body">
+              <h3>Funnel Studio</h3>
+              <p class="project-meta">2025 · Frontend / Data Visualization</p>
+              <p class="project-copy">
+                <span data-lang="ko">
+                  전환 퍼널을 실시간으로 모니터링하고 병목을 드릴다운할 수 있는 분석 대시보드를 설계했습니다.
+                </span>
+                <span data-lang="en">
+                  Designed an analytics dashboard to monitor conversion funnels and drill into bottlenecks in real
+                  time.
+                </span>
+              </p>
+              <p class="project-tags">React · D3 · Node.js</p>
+              <a class="project-link" href="https://github.com/your-username/funnel-studio" target="_blank" rel="noreferrer">
+                <span data-lang="ko">GitHub에서 보기</span>
+                <span data-lang="en">Open on GitHub</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="./assets/img/project-02.svg" alt="Design system preview" loading="lazy" />
+            <div class="project-body">
+              <h3>System Atlas</h3>
+              <p class="project-meta">2024 · Design System / Platform</p>
+              <p class="project-copy">
+                <span data-lang="ko">
+                  토큰, 컴포넌트, 문서화를 통합한 디자인 시스템을 구축해 화면 개발 속도와 일관성을 향상했습니다.
+                </span>
+                <span data-lang="en">
+                  Built a unified design system with tokens, reusable components, and docs to improve speed and
+                  consistency.
+                </span>
+              </p>
+              <p class="project-tags">TypeScript · Storybook · CI</p>
+              <a class="project-link" href="https://github.com/your-username/system-atlas" target="_blank" rel="noreferrer">
+                <span data-lang="ko">GitHub에서 보기</span>
+                <span data-lang="en">Open on GitHub</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="./assets/img/project-03.svg" alt="Experiment platform preview" loading="lazy" />
+            <div class="project-body">
+              <h3>Launch Pad</h3>
+              <p class="project-meta">2023 · Experimentation / Growth</p>
+              <p class="project-copy">
+                <span data-lang="ko">
+                  기능 플래그와 실험 템플릿을 제공하는 내부 플랫폼을 제작해 실험 사이클 시간을 단축했습니다.
+                </span>
+                <span data-lang="en">
+                  Created an internal platform with feature flags and experiment templates to reduce iteration time.
+                </span>
+              </p>
+              <p class="project-tags">Next.js · PostgreSQL · Vercel</p>
+              <a class="project-link" href="https://github.com/your-username/launch-pad" target="_blank" rel="noreferrer">
+                <span data-lang="ko">GitHub에서 보기</span>
+                <span data-lang="en">Open on GitHub</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="section-head">
+          <p class="section-kicker">CONTACT</p>
+          <h2>
+            <span data-lang="ko">좋은 제품을 함께 만들 팀을 찾고 있습니다.</span>
+            <span data-lang="en">Looking for teams that care about product quality and speed.</span>
+          </h2>
+        </div>
+        <div class="contact-layout">
+          <p class="contact-copy">
+            <span data-lang="ko">
+              아래 링크는 플레이스홀더입니다. 본인 정보로 교체하면 바로 사용 가능합니다. 협업, 포지션 제안,
+              프로젝트 문의 모두 환영합니다.
+            </span>
+            <span data-lang="en">
+              The links below are placeholders. Replace them with your own profile links to go live immediately.
+              Open to collaboration, job opportunities, and product projects.
+            </span>
+          </p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:hello@example.com">Email</a>
+            <a class="btn btn-ghost" href="https://github.com/your-username" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/your-linkedin-id" target="_blank" rel="noreferrer">
+              LinkedIn
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        © <span data-current-year></span> Kim Dev.
+        <span data-lang="ko">모든 권리 보유.</span>
+        <span data-lang="en">All rights reserved.</span>
+      </p>
+    </footer>
+
+    <script src="./assets/js/main.js" defer></script>
+  </body>
+</html>

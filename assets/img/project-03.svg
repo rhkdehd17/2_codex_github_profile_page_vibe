@@ -1,0 +1,17 @@
+<svg width="1280" height="880" viewBox="0 0 1280 880" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="880" fill="#111111"/>
+  <rect x="84" y="84" width="1112" height="712" rx="26" fill="#171717" stroke="#333333" stroke-width="4"/>
+  <rect x="146" y="146" width="988" height="586" rx="18" fill="#F0EBDD"/>
+  <rect x="214" y="214" width="584" height="100" rx="12" fill="#D9D2C3"/>
+  <rect x="834" y="214" width="232" height="232" rx="12" fill="#B63B16"/>
+  <rect x="214" y="340" width="392" height="324" rx="12" fill="#121212"/>
+  <rect x="630" y="340" width="176" height="324" rx="12" fill="#D9D2C3"/>
+  <rect x="834" y="474" width="232" height="190" rx="12" fill="#121212"/>
+  <path d="M244 372H576" stroke="#F0EBDD" stroke-width="12"/>
+  <path d="M244 422H536" stroke="#F0EBDD" stroke-width="12" opacity="0.7"/>
+  <path d="M244 472H486" stroke="#F0EBDD" stroke-width="12" opacity="0.48"/>
+  <path d="M660 374H776" stroke="#111111" stroke-width="10"/>
+  <path d="M660 414H754" stroke="#111111" stroke-width="10" opacity="0.6"/>
+  <path d="M860 520H1038" stroke="#F0EBDD" stroke-width="10"/>
+  <path d="M860 562H994" stroke="#F0EBDD" stroke-width="10" opacity="0.68"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg width="1280" height="960" viewBox="0 0 1280 960" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="960" fill="#EDE6D8"/>
+  <rect x="100" y="108" width="1080" height="744" rx="32" fill="#F7F2E8" stroke="#CFC3AE" stroke-width="4"/>
+  <rect x="154" y="172" width="972" height="616" rx="24" fill="#111111"/>
+  <circle cx="356" cy="428" r="172" fill="#B63B16"/>
+  <circle cx="922" cy="510" r="150" fill="#F5D2B3"/>
+  <path d="M540 312H1066" stroke="#F7F2E8" stroke-width="12"/>
+  <path d="M540 374H980" stroke="#F7F2E8" stroke-width="12" opacity="0.88"/>
+  <path d="M540 436H904" stroke="#F7F2E8" stroke-width="12" opacity="0.76"/>
+  <path d="M540 498H1030" stroke="#F7F2E8" stroke-width="12" opacity="0.66"/>
+  <path d="M540 560H870" stroke="#F7F2E8" stroke-width="12" opacity="0.54"/>
+  <rect x="250" y="626" width="220" height="70" rx="35" fill="#F7F2E8"/>
+  <text x="280" y="672" fill="#111111" font-family="Space Grotesk, Arial, sans-serif" font-size="36" letter-spacing="1.4">PROFILE</text>
+</svg>
